@@ -1,3 +1,6 @@
+> [!NOTE]
+> Este proyecto ha sido archivado porque ahora contamos con una versión mejor implementada y más cómoda de usar en nuestra web. Al crear un evento de juegos de mesa o cualquier otro con plantilla, se crea automáticamente el cartel con el qr ya puesto y se aplica en la web.
+
 # Generador de carteles
 Generador de carteles a partir de una plantilla SVG. El programa genera automáticamente un código QR, rellena la plantilla con los datos proporcionados y exporta el resultado en formato PDF y PNG.
 
