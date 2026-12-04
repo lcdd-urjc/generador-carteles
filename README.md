@@ -1,5 +1,10 @@
 > [!NOTE]
-> Este proyecto ha sido archivado porque ahora contamos con una versión mejor implementada y más cómoda de usar en nuestra web. Al crear un evento de juegos de mesa o cualquier otro con plantilla, se crea automáticamente el cartel con el qr ya puesto y se aplica en la web.
+> **Proyecto archivado:** Este script se ha quedado obsoleto porque ahora contamos con una versión integrada directamente en la web. Al crear un evento con plantilla, el cartel se genera automáticamente con el código QR y se publica sin necesidad de hacer nada más.
+>
+> <details>
+> <summary>Limitaciones de este script</summary>
+> El script, tal como está, está pensado para que funcione para el cartel del evento de juegos de mesa. La fecha sigue el formato que usa ese cartel (`VIERNES 11 Diciembre`). Tendrás que cambiar el script o utilizar la versión web para carteles que sigan otro formato de fecha.
+> </details>
 
 # Generador de carteles
 Generador de carteles a partir de una plantilla SVG. El programa genera automáticamente un código QR, rellena la plantilla con los datos proporcionados y exporta el resultado en formato PDF y PNG.
